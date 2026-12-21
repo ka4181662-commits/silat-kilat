@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Silat Kala</string>
+    <string name="menu_title">SILAT KALA</string>
+    <string name="menu_subtitle">DUEL PENDEKAR NUSANTARA</string>
+    <string name="btn_arcade">Turnamen Arcade</string>
+    <string name="btn_vs_ai">Lawan AI</string>
+    <string name="btn_moves">Daftar Jurus</string>
+    <string name="btn_records">Rekor &amp; Pengaturan</string>
+    <string name="btn_fight">MULAI TARUNG</string>
+    <string name="btn_back">Kembali</string>
+    <string name="btn_pause">Jeda</string>
+    <string name="btn_resume">Lanjutkan</string>
+    <string name="btn_rematch">Tanding Ulang</string>
+    <string name="btn_next_stage">Lanjut Babak</string>
+    <string name="btn_menu">Menu Utama</string>
+    <string name="cd_joystick">Joystick arah petarung</string>
+    <string name="cd_btn_punch">Tombol pukul</string>
+    <string name="cd_btn_kick">Tombol tendang</string>
+    <string name="cd_btn_block">Tombol tangkis</string>
+    <string name="cd_btn_special_1">Tombol jurus satu</string>
+    <string name="cd_btn_special_2">Tombol jurus dua</string>
+    <string name="cd_btn_ultimate">Tombol jurus pamungkas</string>
+    <string name="cd_arena_bg">Latar arena pertarungan</string>
+    <string name="cd_fighter_portrait">Potret pendekar</string>
+</resources>

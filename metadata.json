@@ -1,0 +1,6 @@
+{
+  "name": "Silat Kala",
+  "description": "Game pertarungan 2D realistis bertema Pencak Silat dan fantasi Nusantara dengan kombo, jurus elemen, mode Lawan AI bertingkat, dan Turnamen Arcade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
